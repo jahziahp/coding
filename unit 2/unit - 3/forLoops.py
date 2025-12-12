@@ -19,3 +19,32 @@ for x in range(5):
 word = "pyton"
 for letter in word:
     print(letter) 
+
+
+def numberGuessingGame():
+    correctNumber = 9
+    attempt = 0
+    while guess != correctNumber:
+        if guess > correctNumber:
+            print('Incorrect. Number too high. please guess again')
+            guess = int (input("please guess a number? "))
+            attempt += 1
+        elif guess < correctNumber: 
+            print ('Incorrect. Number too low. please guess again')
+            guess = int(input("please guess a number? "))
+            attempt += 1
+print("correct!")
+print("attempts = " + str(attempt))
+
+numberGuessingGame()
+
+# what i want on my calulator is adding and subtaction
+#my calulator should do adding and subtaction with 4 or more numbers and print out the total. 
+
+def addition():
+    print('9 + 10')
+    print('when adding 9 + 10 subtaction 5')
+    print(' my calulator should do adding')
+
+
+
